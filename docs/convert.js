@@ -211,6 +211,11 @@ window.MdConfluence = (() => {
         text: title,
         level: Number(el.tagName[1]),
       });
+      const jump = el.ownerDocument.createElement("span");
+      jump.id = el.id + "-toc";
+      jump.className = "mv-heading-anchor";
+      jump.setAttribute("aria-hidden", "true");
+      el.prepend(jump);
       const slug = fold(title)
         .replace(/[^\p{L}\p{M}\p{N}\s_-]/gu, "")
         .replace(/\s+/g, "-");

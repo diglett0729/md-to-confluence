@@ -1,0 +1,19 @@
+{
+  "name": "md-confluence-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline Markdown and Obsidian document bundles for the Confluence HTML macro",
+  "type": "module",
+  "engines": {
+    "node": ">=18.18"
+  },
+  "bin": {
+    "md-confluence": "bin/md-confluence.mjs"
+  },
+  "files": [
+    "bin",
+    "docs",
+    ".claude/skills/md-confluence",
+    "README.md"
+  ]
+}
